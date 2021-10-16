@@ -1,1 +1,1 @@
-используем следующую фигму как основу основ
+используем [следующую фигму](https://www.figma.com/file/YsKHXKh6jffThp6uqPqsVV/Telegram-Design-System-(Community)?node-id=390%3A8174) как основу основ
